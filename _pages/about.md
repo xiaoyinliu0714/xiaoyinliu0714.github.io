@@ -19,6 +19,7 @@ I am currently a Ph.D. student at [Institute of Automation](https://ia.cas.cn/),
 
 # 📝 Publications 
 ## Preprints
+- **Xiao-Yin Liu**, Guotao Li$^\*$, Robert Riener, Zeng-Guang Hou$^\*$, "[Embodied lower-limb exoskeleton assistance: survey, challenges, and perspectives](https://arxiv.org/abs/2611.34408)", arxiv preprint, 2026. [[Project Page](https://xiaoyinliu0714.github.io/EmbExo/)]
 - **Xiao-Yin Liu**, Guotao Li$^\*$, Long Sun, Xu Liang, Zeng-Guang Hou$^\*$, "[ExoTraj: A general lower-limb exoskeleton assistance policy for complex environments](https://arxiv.org/abs/2606.16876)", arxiv preprint, 2026. [[Project Page](https://xiaoyinliu0714.github.io/Home_ExoTraj/)]
 - **Xiao-Yin Liu**, Guotao Li$^\*$, Weiqun Wang, Zeng-Guang Hou$^\*$, "[Personalized lower-limb exoskeleton assistance via preference-based Bayesian optimization](https://arxiv.org/abs/2608.09015)", arxiv preprint, 2026. [[Movie](https://www.youtube.com/watch?v=8X1SFqUU4G4)]
 - **Xiao-Yin Liu**, Guotao Li$^\*$, Weiqun Wang, Zeng-Guang Hou$^\*$, "[Assistance torque estimation via dynamics-aware optimization for lower-limb exoskeleton in complex environments](https://arxiv.org/abs/2609.15352)", arxiv preprint, 2026. [[Movie](https://www.youtube.com/watch?v=CGxDD0jKpak)]
